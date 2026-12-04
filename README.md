@@ -1,6 +1,6 @@
 [![make.fun · u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6?ref=41fw6r6c)
 [![rank](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/hajilok/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6-agy/rank.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/leaderboard?ref=41fw6r6c)
-[![reward](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/hajilok/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6-agy/reward.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/leaderboard?ref=41fw6r6c)
+[![reward](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/hajilok/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6-agy/reward.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6?ref=41fw6r6c)
 
 # Fridge Raid Breakfast: The $5 Student Recipe Contest
 
